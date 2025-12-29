@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Student Portal</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+    <h1>Student Management Portal</h1>
+
+    <!-- LOGIN -->
+    <div id="login-box">
+      <input type="text" id="username" placeholder="Username" />
+      <input type="password" id="password" placeholder="Password" />
+      <button onclick="login()">Login</button>
+    </div>
+
+    <!-- STUDENT DASHBOARD -->
+    <div id="dashboard" class="hidden">
+      <h2>Student Profile</h2>
+      <div id="profile"></div>
+
+      <h3>Documents</h3>
+      <ul id="documents"></ul>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
